@@ -46,6 +46,7 @@
 - **[Server-stats Script](https://github.com/xamixfl/Server-stats)**
 - **[Weather-API](https://github.com/xamixfl/Weather-API)**
 - **[Task-Tracker](https://github.com/xamixfl/Task-Tracker)**
+- **[Projects for Backend-course](https://github.com/xamixfl/Backend-projects)**
 
 ---
 
