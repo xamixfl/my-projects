@@ -36,6 +36,8 @@
 
 ## BMSTU IU7 LABS
 
+- **[Scenograph --- Course Work Computer Graphics](https://github.com/xamixfl/BMSTU-CourseWork-Computer-Graphics)**
+- **[Analysis of Algorithms](https://github.com/xamixfl/Analysis-of-Algorithms)**
 - **[Data Types and Structures](https://github.com/xamixfl/DTaS)**
 - **[Python Labs](https://github.com/xamixfl/labs_python)**
 
